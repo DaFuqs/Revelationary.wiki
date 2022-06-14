@@ -1,1 +1,14 @@
-Welcome to the Revelationary wiki!
+# Revelations
+> "[a] revelation is the revealing or disclosing of some form of truth or knowledge"
+
+If you are the designer of a progression based mod or modpack you have come to the right place.
+
+With Revelationary, you are able to use [Data Packs](https://github.com/DaFuqs/Revelationary/wiki/Revelations-via-Data-Pack) or the [Revelation API](https://github.com/DaFuqs/Revelationary/wiki/Revelation-API) to gradually reveal blocks in the world as the player progresses. A plain stone filled cleft might be revealed as bursting with life and ore as the player defeats a boss or reaches an important milestone.
+
+As long as a player does not have the necessary progress the blocks and items you register with Revelationary via API or Data Pack will just have cryptic names and in case of blocks in the world, will drop the same drops as the block it is disguised as, giving the player a seamless experience without getting flooded with unknown resources that they are not able to use at the start. Instead you can introduce resources just as they are needed.
+
+
+# Limitations
+Besides visuals and drops, the block retains all the properties of the original block: Hitbox, if light passes through and everything else. Keep that in mind when searching for fitting candidates. A perfect disguise for your Ore would be stone or deepslate, since these share a lot of similarities. Similarly you could disguise your elusive plant with a poppy: Both have a small hitbox and players can walk through them.
+
+If you are a programmer you can use the [Revelation API](https://github.com/DaFuqs/Revelationary/wiki/Revelation-API) to dynamically change your blocks properties depending on if they are visible to the player, or not. This way you could even disguise your flower as air. Returning an empty hitbox when disguised and disguising as air your players might not even know it is there until they can see them!

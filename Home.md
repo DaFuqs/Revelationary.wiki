@@ -9,7 +9,7 @@ As long as a player does not have the necessary progress the blocks and items yo
 
 
 # Limitations
-Besides visuals and drops, the block retains all the properties of the original block: Hitbox, if light passes through and everything else. Keep that in mind when searching for fitting candidates. A perfect disguise for your Ore would be stone or deepslate, since these share a lot of similarities. Similarly you could disguise your elusive plant with a poppy: Both have a small hitbox and players can walk through them.
+Besides visuals and drops, disguised blocks retain all the properties of the original block: Hitbox, if light passes through and everything else. Keep that in mind when searching for fitting candidates. A perfect disguise for your Ore would be stone or deepslate, since these share a lot of similarities. Similarly you could disguise your elusive plant with a poppy: Both have a small hitbox and players can walk through them.
 
 If you are a programmer you can use the [Revelation API](https://github.com/DaFuqs/Revelationary/wiki/Revelation-API) to dynamically change your blocks properties depending on if they are visible to the player, or not. This way you could even disguise your flower as air. Returning an empty hitbox when disguised and disguising as air your players might not even know it is there until they can see them!
 

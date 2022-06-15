@@ -27,10 +27,10 @@ Triggered when the player receives an advancement. A great way to build complex 
 ```
 
 ## Hidden block/item revealed: "revelationary:had_revelation"
-When a block or item is revealed to the player this
+When a block is revealed to the player. Does not trigger for items.
 
 ### Properties
-* "revelation_identifier": The block or item identifier that was revealed. If empty or omitted triggers for any revelation.
+* "revelation_identifier": The block identifier that was revealed. If empty or omitted triggers for any revelation.
 
 ### Example
 ```

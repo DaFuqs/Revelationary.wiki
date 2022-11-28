@@ -21,7 +21,7 @@ In the data pack, these json files have to be placed in a folder `resources/data
 }
 ```
 
-Now instead of grass, all the player sees are beacons, obsidian and netherite. That is, of course, until they get the advancement "minecraft:nether/root", at which all those blocks turn "back" into grass. Nether Stars will look like enchanted gunpowder (since it inherits the enchantment glint of the nether stars). Of course this is a really useless example, but it get's the point across.
+Now instead of grass, all the player sees are beacons, obsidian and netherite. That is, until they get the advancement "minecraft:nether/root", at which all those blocks turn "back" into grass. Nether Stars will look like enchanted gunpowder (since it inherits the enchantment glint of the nether stars). Of course this is a really useless example, but it get's the point across.
 
 ![Item Result](https://github.com/DaFuqs/Revelationary/blob/master/images/item.png?raw=true "How Nether Stars look when cloaked")
 ![Block Result](https://github.com/DaFuqs/Revelationary/blob/master/images/screenshot.png?raw=true "The Result of that json when having no advancements")

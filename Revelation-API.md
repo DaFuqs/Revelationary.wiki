@@ -27,12 +27,12 @@ public class MyCloakedLogBlock extends PillarBlock implements RevelationAware {
 	// In case of this custom log, it returns the BlockState of vanilla oak logs
 	// that is turned in the same direction
 	@Override
-	public Hashtable<BlockState, BlockState> getBlockStateCloaks() {
-		Hashtable<BlockState, BlockState> hashtable = new Hashtable<>();
+	public Map<BlockState, BlockState> getBlockStateCloaks() {
+		Map<BlockState, BlockState> cloaks = new Hashtable<>();
 		for (Direction.Axis axis : PillarBlock.AXIS.getValues()) {
-			hashtable.put(this.getDefaultState().with(PillarBlock.AXIS, axis), Blocks.OAK_LOG.getDefaultState().with(PillarBlock.AXIS, axis));
+			cloaks.put(this.getDefaultState().with(PillarBlock.AXIS, axis), Blocks.OAK_LOG.getDefaultState().with(PillarBlock.AXIS, axis));
 		}
-		return hashtable;
+		return cloaks;
 	}
 	
 	// How the item of this log should look to the player when cloaked

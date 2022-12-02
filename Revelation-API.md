@@ -55,6 +55,25 @@ public class MyCloakedLogBlock extends PillarBlock implements RevelationAware {
 	public void onUncloak() {
 		// spawn particles
 	}
+
+	/**
+	 * Optionally return a mapping of a revelation aware item and the text that should be used as translation
+	 * If you return null (the default) it's name will be scattered unreadable instead
+	 * @return the matching of the item and the text it will use when not revealed
+	 */
+	@Nullable default Pair<Item, MutableText> getCloakedItemTranslation() {
+		return new Pair<>(this.asItem(), TranslatableText.of("block.demo.weird_log"));
+	}
+	
+	/**
+	 * Optionally return a mapping of a revelation aware block and the text that should be used as translation
+	 * If you return null (the default) it's name will be scattered unreadable instead
+	 * @return the matching of the block and the text it will use when not revealed
+	 */
+	@Nullable default Pair<Block, MutableText> getCloakedBlockTranslation() {
+		return new Pair<>(this, TranslatableText.of("block.demo.weird_log"));
+	}
+	
 	
 }
 ```

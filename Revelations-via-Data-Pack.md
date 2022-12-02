@@ -29,9 +29,9 @@ Now instead of grass, all the player sees are beacons, obsidian and netherite. T
 ![Block Result](https://github.com/DaFuqs/Revelationary/blob/master/images/screenshot.png?raw=true "The Result of that json when having no advancements")
 
 # Changing Cloaked Block Names
-With version 1.1 comes a new option: Changing cloaked block and item names. For that just add two new entries `item_name_replacements` and `block_name_replacements` that map block / item ids to translation strings. These are getting looked up in language files, so you are able to create your own unique new names, or just reference existing ones.
+With version 1.1 comes a new optional option: Changing cloaked block and item names. For that just add two new entries `item_name_replacements` and `block_name_replacements` that map block / item ids to translation strings. These are getting looked up in language files, so you are able to create your own unique new names, or just reference existing ones.
 
-In this example cloaked nether stars will have the name "Poppy" and diamond ore will read "Probably Stone?"
+In this example cloaked nether stars will have the name "Poppy" and diamond ore will read "Probably Stone?".
 
 
 ```json

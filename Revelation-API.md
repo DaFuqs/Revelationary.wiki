@@ -80,7 +80,7 @@ public class MyCloakedLogBlock extends PillarBlock implements RevelationAware {
 
 # Revelation Callback
 If you want to receive notifications when revelations happen you can create your own `RevealingCallback`.
-This will provide you with a single function that get's called every time blocks or items will get revealed and will include all blocks and items revealed, not just those from your mod. The flag "isJoinPacket" is set to `true` the first time a player joins a world and get's synched their advancements, right when logging in and all their advancements from previous play sessions get synched. Every time while the player is playing and revelations happen that boolean will be `false`.
+This will provide you with a method that get's called every time blocks or items will get revealed and will include all blocks and items revealed, not just those from your mod. The flag "isJoinPacket" is set to `true` the first time a player joins a world and get's synched their advancements, right when logging in and all their advancements from previous play sessions get synched. Every time while the player is actively playing and revelations happen that boolean will be `false`.
 
 You have to register your callback using `RevealingCallback.register(this)`
 

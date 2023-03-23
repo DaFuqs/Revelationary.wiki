@@ -19,14 +19,14 @@ In the data pack, these json files have to be placed in a folder `resources/data
   "items": {
     "minecraft:nether_star": "minecraft:gunpowder"
   },
-  "advancement": "minecraft:nether/root",
+  "advancement": "minecraft:nether/root"
 }
 ```
 
 Now instead of grass, all the player sees are beacons, obsidian and netherite. That is, until they get the advancement "minecraft:nether/root", at which all those blocks turn "back" into grass. Nether Stars will look like enchanted gunpowder (since it inherits the enchantment glint of the nether stars). Of course this is a really useless example, but it get's the point across.
 
-![Item Result](https://github.com/DaFuqs/Revelationary/blob/master/images/item.png?raw=true "How Nether Stars look when cloaked")
-![Block Result](https://github.com/DaFuqs/Revelationary/blob/master/images/screenshot.png?raw=true "The Result of that json when having no advancements")
+![Item Result](https://github.com/DaFuqs/Revelationary/blob/1.19.3/images/item.png?raw=true "How Nether Stars look when cloaked")
+![Block Result](https://github.com/DaFuqs/Revelationary/blob/1.19.3/images/screenshot.png?raw=true "The Result of that json when having no advancements")
 
 # Changing Cloaked Block Names
 With version 1.1 comes a new optional option: Changing cloaked block and item names. For that just add two new entries `item_name_replacements` and `block_name_replacements` that map block / item ids to translation strings. These are getting looked up in language files, so you are able to create your own unique new names, or just reference existing ones.
